@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/woocommerce-product-addon',
-        'pretty_version' => 'v34.0.15',
-        'version' => '34.0.15.0',
-        'reference' => '1a3f284337fc99fafdc57809026c44a4498500ce',
+        'pretty_version' => 'v34.0.16',
+        'version' => '34.0.16.0',
+        'reference' => 'a787acdd6df1bb1e6520deb19bd2c9a884a656a2',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         'codeinwp/themeisle-sdk' => array(
-            'pretty_version' => '3.3.73',
-            'version' => '3.3.73.0',
-            'reference' => 'f242bafc4d216bcb1957d800bf9bde679514d137',
+            'pretty_version' => '3.3.76',
+            'version' => '3.3.76.0',
+            'reference' => 'b80276205690d54a1bd83ebe47bd3bde5921591e',
             'type' => 'library',
             'install_path' => __DIR__ . '/../codeinwp/themeisle-sdk',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'codeinwp/woocommerce-product-addon' => array(
-            'pretty_version' => 'v34.0.15',
-            'version' => '34.0.15.0',
-            'reference' => '1a3f284337fc99fafdc57809026c44a4498500ce',
+            'pretty_version' => 'v34.0.16',
+            'version' => '34.0.16.0',
+            'reference' => 'a787acdd6df1bb1e6520deb19bd2c9a884a656a2',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

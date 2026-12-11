@@ -1,9 +1,9 @@
 === PPOM - Product Addons & Custom Fields for WooCommerce ===
 Contributors: themeisle
-Tags: product addons, woocommerce product addons, woocommerce product options, custom fields, variable products
+Tags: product addons, extra product options, woocommerce product options, custom fields, variable products
 Requires at least: 6.2
-Tested up to: 7.1
-Stable tag: 34.0.15
+Tested up to: 7.2
+Stable tag: 34.0.16
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 7.2
@@ -27,6 +27,8 @@ Are you a WooCommerce store owner looking to offer personalized products? PPOM (
 - **Increase Sales Potential**: With dynamic pricing adjustments and enticing customization options, you empower customers to get exactly what they want, increasing both satisfaction and sales.
 
 - **Simple Setup**: Get woo custom fields running on any product page in minutes, no coding required.
+
+- **Conditional Logic**: Show extra fields only when a customer's earlier choice needs them, so product pages stay short.
 
 Increase sales and customer satisfaction by offering tailored product options and add-ons. PPOM is built for WooCommerce stores that need unique, customizable products.
 
@@ -93,6 +95,8 @@ Set up conditional fields, dynamic pricing, and validation rules on any product 
 [youtube https://www.youtube.com/watch?v=wGQBOzyMF4U]
 
 ## PPOM PRO Inputs:
+
+PPOM PRO adds 30+ extra product options, including a color picker, image dropdowns, image options, file uploads and a price matrix.
 
 💎 **Audio/Video**: Allow customers to select audio/video from predefined audios/videos by admin. [View Demo](https://demo-ppom-lite.vertisite.cloud/product/demo-for-video-music/)
 
@@ -259,9 +263,16 @@ Please follow the reporting protocols outlined on our [Security Page](https://th
 
 == Changelog ==
 
-##### [Version 34.0.15](https://github.com/Codeinwp/woocommerce-product-addon/compare/v34.0.14...v34.0.15) (2026-11-26)
+##### [Version 34.0.16](https://github.com/Codeinwp/woocommerce-product-addon/compare/v34.0.15...v34.0.16) (2026-12-11)
 
-- Enhanced security
+- Fixed unused-image cleanup crashing when no directory was opened
+- Fixed Cyrillic product tags and categories disappearing after saving field groups
+- Fixed hidden conditional options still adding charges to cart totals
+- Fixed legacy price mode charging edited prices instead of saved prices
+- Fixed image hover previews on cached product pages
+- Fixed large image previews loading before hover
+- Fixed products with required options adding without selections
+- Fixed checkbox default options not ticked on WordPress 7.2
 - Updated dependencies
 
 
