@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/woocommerce-product-addon',
-        'pretty_version' => 'v34.0.17',
-        'version' => '34.0.17.0',
-        'reference' => 'a8ed7d08a5e4dc3c3bbfd8eb2323e348a027f22a',
+        'pretty_version' => 'v34.0.18',
+        'version' => '34.0.18.0',
+        'reference' => 'b7e4fca02eca8fdc256b609ea3dc533432c54250',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'codeinwp/woocommerce-product-addon' => array(
-            'pretty_version' => 'v34.0.17',
-            'version' => '34.0.17.0',
-            'reference' => 'a8ed7d08a5e4dc3c3bbfd8eb2323e348a027f22a',
+            'pretty_version' => 'v34.0.18',
+            'version' => '34.0.18.0',
+            'reference' => 'b7e4fca02eca8fdc256b609ea3dc533432c54250',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

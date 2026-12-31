@@ -47,6 +47,8 @@ class ComposerStaticInit1c7dbd6e79892d1f66b6511a480f6138
         'PPOM\\Cart\\SessionCartRecalc' => __DIR__ . '/../..' . '/src/Cart/SessionCartRecalc.php',
         'PPOM\\Cart\\WooCommerceCartLifecycleHooks' => __DIR__ . '/../..' . '/src/Cart/WooCommerceCartLifecycleHooks.php',
         'PPOM\\Compatibility\\LegacyFunctionShim' => __DIR__ . '/../..' . '/src/Compatibility/LegacyFunctionShim.php',
+        'PPOM\\Conditions\\FieldVisibility' => __DIR__ . '/../..' . '/src/Conditions/FieldVisibility.php',
+        'PPOM\\Conditions\\RuleEvaluator' => __DIR__ . '/../..' . '/src/Conditions/RuleEvaluator.php',
         'PPOM\\Core\\BootstrapKernel' => __DIR__ . '/../..' . '/src/Core/BootstrapKernel.php',
         'PPOM\\Core\\Bootstrap\\HposCompatibilityRegistration' => __DIR__ . '/../..' . '/src/Core/Bootstrap/HposCompatibilityRegistration.php',
         'PPOM\\Core\\Bootstrap\\I18nRegistration' => __DIR__ . '/../..' . '/src/Core/Bootstrap/I18nRegistration.php',

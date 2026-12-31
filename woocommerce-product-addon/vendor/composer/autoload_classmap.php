@@ -20,6 +20,8 @@ return array(
     'PPOM\\Cart\\SessionCartRecalc' => $baseDir . '/src/Cart/SessionCartRecalc.php',
     'PPOM\\Cart\\WooCommerceCartLifecycleHooks' => $baseDir . '/src/Cart/WooCommerceCartLifecycleHooks.php',
     'PPOM\\Compatibility\\LegacyFunctionShim' => $baseDir . '/src/Compatibility/LegacyFunctionShim.php',
+    'PPOM\\Conditions\\FieldVisibility' => $baseDir . '/src/Conditions/FieldVisibility.php',
+    'PPOM\\Conditions\\RuleEvaluator' => $baseDir . '/src/Conditions/RuleEvaluator.php',
     'PPOM\\Core\\BootstrapKernel' => $baseDir . '/src/Core/BootstrapKernel.php',
     'PPOM\\Core\\Bootstrap\\HposCompatibilityRegistration' => $baseDir . '/src/Core/Bootstrap/HposCompatibilityRegistration.php',
     'PPOM\\Core\\Bootstrap\\I18nRegistration' => $baseDir . '/src/Core/Bootstrap/I18nRegistration.php',
